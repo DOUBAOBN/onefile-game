@@ -1,0 +1,4 @@
+node_modules/
+**/verify/
+assets/starter/dist/
+assets/raw/

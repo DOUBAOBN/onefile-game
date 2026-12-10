@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game title</title>
+<style>
+  html,body{margin:0;height:100%;background:#05060c;overflow:hidden;color:#dff6ff;
+    font-family:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+  canvas{display:block;position:fixed;inset:0}
+  #hud{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;
+    justify-content:space-between;padding:22px 30px;text-shadow:0 0 14px rgba(0,229,255,.6)}
+  .row{display:flex;justify-content:space-between;align-items:flex-end}
+  .big{font-size:46px;font-weight:700;letter-spacing:2px;font-variant-numeric:tabular-nums;line-height:1}
+  .lbl{font-size:11px;letter-spacing:4px;opacity:.6;margin-top:6px}
+  .ov{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:16px;text-align:center;cursor:pointer;
+    background:radial-gradient(ellipse at center,rgba(5,6,12,.45),rgba(5,6,12,.92))}
+  .ov h1{margin:0;font-size:56px;letter-spacing:12px;font-weight:800;color:#fff;
+    text-shadow:0 0 22px #00e5ff,0 0 64px #ff2bd6}
+  .ov p{margin:0;font-size:14px;letter-spacing:5px;opacity:.8}
+  .hidden{display:none}
+</style>
+</head>
+<body>
+<div id="hud">
+  <div class="row">
+    <div><div class="big" id="a">0</div><div class="lbl">LABEL A</div></div>
+    <div style="text-align:right"><div class="big" id="b">0</div><div class="lbl">LABEL B</div></div>
+  </div>
+</div>
+<div class="ov" id="start">
+  <h1>TITLE</h1>
+  <p>CLICK OR PRESS ENTER TO START</p>
+</div>
+<div class="ov hidden" id="end">
+  <h1 id="endTitle">END</h1>
+  <p id="endInfo"></p>
+</div>
+<!--BUNDLE-->
+</body>
+</html>

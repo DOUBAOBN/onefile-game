@@ -1,0 +1,16 @@
+{
+  "name": "onefile-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill that builds a 3D or 2D game as one self-contained HTML file, generated entirely by code and verified in headless Chrome.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "n8ao": "^2.1.1",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0"
+  }
+}
